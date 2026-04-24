@@ -1,0 +1,3 @@
+câu lệnh UPDATE trên không tác động được vào CSDL dù không báo lỗi biên dịch vì:
+Thiếu @Modifying: Mặc định, @Query trong Spring Data JPA chỉ hiểu các câu lệnh SELECT. Với các lệnh thay đổi dữ liệu, bắt buộc phải đánh dấu bằng @Modifying để Spring biết cần thực thi chúng như một lệnh cập nhật thay vì truy vấn dữ liệu.
+Thiếu @Transactional: Các thao tác thay đổi dữ liệu yêu cầu phải nằm trong một Transaction. Nếu không có Transaction, JPA sẽ không thể commit thay đổi xuống cơ sở dữ liệu.
